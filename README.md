@@ -5,7 +5,7 @@
 <p align="center"><strong>Know what your app sends before your users do.</strong></p>
 
 <p align="center">
-  <a href="#install">Quick start</a> · <a href="#use-the-skill-in-an-agent">Agent setup</a> · <a href="#scan-from-the-cli-or-ci">Scanner options</a> · <a href="references/audit.md">Audit playbook</a>
+  <a href="#install">Quick start</a> · <a href="#run-a-privacy-audit-with-an-agent-skill">Agent setup</a> · <a href="#find-telemetry-and-audit-outbound-network-calls">Scanner options</a> · <a href="references/audit.md">Audit playbook</a>
 </p>
 
 <p align="center"><img src="https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&amp;logoColor=white" alt="Node.js 22 or newer"> <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-277da1" alt="Windows, macOS and Linux"> <img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="Apache 2.0 license"></p>
@@ -33,7 +33,7 @@ zero-telemetry-install --agent codex
 
 You can run `node /path/to/zero-telemetry-skill/scripts/scan.mjs` and `node /path/to/zero-telemetry-skill/scripts/install.mjs` directly from a checkout. Quote paths with spaces. If Windows PowerShell blocks the script shims, use `npm.cmd`, `zero-telemetry.cmd`, and `zero-telemetry-install.cmd`.
 
-## Use the skill in an agent
+## Run a privacy audit with an agent skill
 
 Select the installer profile for your client. `--root` targets another checkout. `--scope user` installs for all projects in the selected client.
 
@@ -54,7 +54,7 @@ Start a new session and ask the agent to use `zero-telemetry-skill`.
 
 > Audit this checkout and its release package for analytics, crash uploads, and unintended outbound requests. Give me file and line evidence, explain how each finding could run, and list the scenarios that still need runtime testing.
 
-## Scan from the CLI or CI
+## Find telemetry and audit outbound network calls
 
 | Option | Behavior |
 | --- | --- |
@@ -72,7 +72,7 @@ Start a new session and ask the agent to use `zero-telemetry-skill`.
 
 The scanner inspects source, configuration, manifests, and lockfiles locally. It skips dependency caches, installed skill directories, and generated folders by default. Scan the shipping package or build folder separately. Coverage records opaque binaries, symlinks, and unreadable or oversized files that the scanner encounters. Test source findings are marked `review`. Exit `0` means the requested gate passed. Exit `1` means the command failed.
 
-### Inspect a shipping package
+### Find analytics and tracking in a release package
 
 ```sh
 zero-telemetry App.msix --artifacts --sha256 --json
@@ -122,7 +122,7 @@ After tracing a finding, record the exact path, rule, and fingerprint from the r
 
 The report counts exceptions and reports unused entries for review. Keep exceptions narrow and check CI policy changes alongside source changes.
 
-## What counts as release evidence
+## Verify offline-first privacy claims
 
 A static match is a lead, and a clean scan covers only the files and patterns inspected. The [release audit playbook](references/audit.md) covers runtime traffic, process attribution, DNS, background retries, mobile permissions and manifests, and safe local replacements. Use it to support a scoped privacy claim for a particular release build and set of tested scenarios.
 
