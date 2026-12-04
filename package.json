@@ -1,0 +1,16 @@
+{
+  "name": "zero-telemetry-skill",
+  "version": "0.4.0",
+  "description": "Agent Skill and local CLI for finding telemetry SDKs, outbound calls, and tracking declarations in release artifacts.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "NoksFluxa™",
+  "repository": { "type": "git", "url": "https://github.com/noksfluxa/zero-telemetry-skill.git" },
+  "bugs": { "url": "https://github.com/noksfluxa/zero-telemetry-skill/issues" },
+  "homepage": "https://github.com/noksfluxa/zero-telemetry-skill#readme",
+  "engines": { "node": ">=22" },
+  "bin": { "zero-telemetry": "scripts/scan.mjs", "zero-telemetry-install": "scripts/install.mjs" },
+  "files": ["SKILL.md", "NOTICE", "scripts", "references", "examples"],
+  "scripts": { "test": "node --test", "test:package": "node .github/scripts/verify-package.mjs", "demo": "node scripts/scan.mjs examples/before" },
+  "keywords": ["agent-skills", "privacy", "telemetry", "offline-first", "codex", "claude-code"]
+}
