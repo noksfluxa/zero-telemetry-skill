@@ -12,6 +12,8 @@
 
 Zero Telemetry helps you find analytics SDKs, crash uploads, device identifiers, remote assets, and outbound connections in your source and release packages. Use the Agent Skill with your coding agent to investigate findings and remove unwanted tracking, or run the scanner yourself in the terminal and CI.
 
+Use it to remove telemetry from a codebase, strip analytics and tracking, or audit outbound network calls while building a local-first offline app. Findings give you a place to investigate whether a tracking SDK is actually used in the release.
+
 Built for privacy audits and offline-first desktop, mobile, and web apps. Runs on Windows, macOS, and Linux with Node.js 22 or newer and no runtime npm dependencies.
 
 - **Scan what ships** including source, manifests, lockfiles, and supported release archives.
@@ -34,6 +36,8 @@ zero-telemetry-install --agent codex
 You can run `node /path/to/zero-telemetry-skill/scripts/scan.mjs` and `node /path/to/zero-telemetry-skill/scripts/install.mjs` directly from a checkout. Quote paths with spaces. If Windows PowerShell blocks the script shims, use `npm.cmd`, `zero-telemetry.cmd`, and `zero-telemetry-install.cmd`.
 
 ## Run a privacy audit with an agent skill
+
+The Zero Telemetry Skill gives Claude Code and Cursor a privacy audit workflow alongside the other supported agents below. The [skills CLI](https://github.com/vercel-labs/skills) offers an `npx skills add` command for installing Agent Skills. The installation instructions in this README use the included installer.
 
 Select the installer profile for your client. `--root` targets another checkout. `--scope user` installs for all projects in the selected client.
 
@@ -125,6 +129,8 @@ The report counts exceptions and reports unused entries for review. Keep excepti
 ## Verify offline-first privacy claims
 
 A static match is a lead, and a clean scan covers only the files and patterns inspected. The [release audit playbook](references/audit.md) covers runtime traffic, process attribution, DNS, background retries, mobile permissions and manifests, and safe local replacements. Use it to support a scoped privacy claim for a particular release build and set of tested scenarios.
+
+For app store privacy compliance, use the inventory and runtime evidence to review your release against the current requirements of each store. The review and declarations remain your responsibility.
 
 ## Development
 
