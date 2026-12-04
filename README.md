@@ -12,10 +12,13 @@ Built for privacy audits and offline-first desktop, mobile, and web apps. Runs o
 
 ## Install
 
-Use Node.js 22 or newer on Windows, macOS, or Linux. Download the `.tgz` from GitHub Releases, or run `npm pack` in a checkout. The package has no runtime npm dependencies. Run the scan and optional skill installer from the app repository.
+Use Node.js 22 or newer on Windows, macOS, or Linux. Clone the repository and install from the checkout.
 
 ```sh
-npm install --global ./zero-telemetry-skill-0.4.0.tgz
+git clone https://github.com/noksfluxa/zero-telemetry-skill.git
+cd zero-telemetry-skill
+npm install --global .
+cd /path/to/your/app
 zero-telemetry . --fail-on high
 zero-telemetry-install --agent codex
 ```
@@ -37,7 +40,7 @@ Select the installer profile for your client. `--root` targets another checkout.
 
 The installer refuses to replace an existing skill unless you pass `--update`. Updates back up the previous folder, including local edits, and print the backup path. For another Agent Skills client, copy `SKILL.md`, `LICENSE`, `NOTICE`, `scripts/`, and `references/` together into its skills directory under `zero-telemetry-skill/`. The agent needs access to the project and a local shell with Node.js to run the scanner. [Agent Skills format](https://agentskills.io/specification)
 
-GitHub Releases also includes a portable skill ZIP. In Claude, upload it from **Customize → Skills** where custom skills are enabled. The hosted session needs access to the files you want audited and Node.js 22 or newer to run the scanner. [Claude custom skill uploads](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)
+The release workflow builds a portable skill ZIP. In Claude, upload it from **Customize → Skills** where custom skills are enabled. The hosted session needs access to the files you want audited and Node.js 22 or newer to run the scanner. [Claude custom skill uploads](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)
 
 Start a new session and ask the agent to use `zero-telemetry-skill`.
 
@@ -122,3 +125,4 @@ Run `npm test` for scanner fixtures, exception handling, and the installer. `npm
 For a missed or incorrect match, include the input type, rule ID if present, and a minimal snippet with any real destinations replaced.
 
 Copyright © 2026 NoksFluxa™. Licensed under [Apache-2.0](LICENSE). See [NOTICE](NOTICE).
+
