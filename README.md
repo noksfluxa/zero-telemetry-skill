@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.jpg" alt="An offline device protected by a shield" width="100%"></p>
+<p align="center"><img src="assets/mascot.png" alt="A ghost with sunglasses cutting a telemetry cable" width="240"></p>
 
 <h1 align="center">Zero Telemetry Skill</h1>
 
