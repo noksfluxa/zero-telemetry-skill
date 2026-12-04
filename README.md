@@ -24,13 +24,25 @@ Scan projects using JavaScript, TypeScript, Python, C#, C++, Java, Kotlin, Swift
 
 ## Install
 
-Use Node.js 22 or newer on Windows, macOS, or Linux. From the project you want to audit, install the Codex skill with one command:
+Use Node.js 22 or newer on Windows, macOS, or Linux. Install the CLI and skill installer globally:
 
 ```sh
-npx --yes --package=zero-telemetry-skill@latest zero-telemetry-install --agent codex
+npm install --global zero-telemetry-skill
+zero-telemetry --help
 ```
 
-To scan the current project, run `npx --yes --package=zero-telemetry-skill@latest zero-telemetry . --fail-on high`.
+Install the skill for your agent across your projects. Run the command for each agent you use:
+
+```sh
+zero-telemetry-install --agent codex --scope user
+zero-telemetry-install --agent claude --scope user
+zero-telemetry-install --agent copilot --scope user
+zero-telemetry-install --agent cursor --scope user
+zero-telemetry-install --agent gemini --scope user
+zero-telemetry-install --agent grok --scope user
+```
+
+Start a new agent session after installation. To scan a project, run `zero-telemetry . --fail-on high` from its directory.
 
 Alternatively, install from a checkout:
 
@@ -38,9 +50,6 @@ Alternatively, install from a checkout:
 git clone https://github.com/noksfluxa/zero-telemetry-skill.git
 cd zero-telemetry-skill
 npm install --global .
-cd /path/to/your/app
-zero-telemetry . --fail-on high
-zero-telemetry-install --agent codex
 ```
 
 You can run `node /path/to/zero-telemetry-skill/scripts/scan.mjs` and `node /path/to/zero-telemetry-skill/scripts/install.mjs` directly from a checkout. Quote paths with spaces. If Windows PowerShell blocks the script shims, use `npm.cmd`, `zero-telemetry.cmd`, and `zero-telemetry-install.cmd`.
