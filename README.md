@@ -16,6 +16,8 @@ Use it to remove telemetry from a codebase, strip analytics and tracking, or aud
 
 Built for privacy audits and offline-first desktop, mobile, and web apps. Runs on Windows, macOS, and Linux with Node.js 22 or newer and no runtime npm dependencies.
 
+Scan projects using JavaScript, TypeScript, Python, C#, C++, Java, Kotlin, Swift, Go, Rust, Dart, PHP, and more. Supported source, configuration, manifest, and package formats are inspected using the rules that apply to each format.
+
 - **Scan what ships** including source, manifests, lockfiles, and supported release archives.
 - **Follow the evidence** with file locations, rule IDs, and local analysis of network captures.
 - **Work with your agent** in Codex, Claude Code, GitHub Copilot, Gemini CLI, and other Agent Skills clients.
@@ -37,7 +39,7 @@ You can run `node /path/to/zero-telemetry-skill/scripts/scan.mjs` and `node /pat
 
 ## Run a privacy audit with an agent skill
 
-The Zero Telemetry Skill gives Claude Code and Cursor a privacy audit workflow alongside the other supported agents below. The [skills CLI](https://github.com/vercel-labs/skills) offers an `npx skills add` command for installing Agent Skills. The installation instructions in this README use the included installer.
+The Zero Telemetry Skill gives Claude Code, Cursor, and the other supported agents below a privacy audit workflow.
 
 Select the installer profile for your client. `--root` targets another checkout. `--scope user` installs for all projects in the selected client.
 
