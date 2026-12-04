@@ -1,6 +1,6 @@
 {
   "name": "zero-telemetry-skill",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Agent Skill and local CLI for finding telemetry SDKs, outbound calls, and tracking declarations in release artifacts.",
   "type": "module",
   "license": "Apache-2.0",
