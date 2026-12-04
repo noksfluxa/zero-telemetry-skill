@@ -31,18 +31,18 @@ npm install --global zero-telemetry-skill
 zero-telemetry --help
 ```
 
-Install the skill for your agent across your projects. Run the command for each agent you use:
+Install the skill for your agent across your local projects. Run the command for each agent you use:
 
 ```sh
 zero-telemetry-install --agent codex --scope user
 zero-telemetry-install --agent claude --scope user
 zero-telemetry-install --agent copilot --scope user
-zero-telemetry-install --agent cursor --scope user
+zero-telemetry-install --agent cursor --scope user  # Cursor or Grok Build Agents Window
 zero-telemetry-install --agent gemini --scope user
-zero-telemetry-install --agent grok --scope user
+zero-telemetry-install --agent grok --scope user    # Grok Build Terminal UI
 ```
 
-Start a new agent session after installation. To scan a project, run `zero-telemetry . --fail-on high` from its directory.
+Local user skills may need separate setup for cloud or remote agent sessions. Start a new agent session after installation. To scan a project, run `zero-telemetry . --fail-on high` from its directory.
 
 Alternatively, install from a checkout:
 
