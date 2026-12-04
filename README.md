@@ -1,6 +1,14 @@
-# Zero Telemetry Skill
+<p align="center"><img src="assets/banner.jpg" alt="An offline device protected by a shield" width="100%"></p>
 
-**Know what your app sends before your users do.**
+<h1 align="center">Zero Telemetry Skill</h1>
+
+<p align="center"><strong>Know what your app sends before your users do.</strong></p>
+
+<p align="center">
+  <a href="#install">Quick start</a> · <a href="#use-the-skill-in-an-agent">Agent setup</a> · <a href="#scan-from-the-cli-or-ci">Scanner options</a> · <a href="references/audit.md">Audit playbook</a>
+</p>
+
+<p align="center"><img src="https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&amp;logoColor=white" alt="Node.js 22 or newer"> <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-277da1" alt="Windows, macOS and Linux"> <img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="Apache 2.0 license"></p>
 
 Zero Telemetry helps you find analytics SDKs, crash uploads, device identifiers, remote assets, and outbound connections in your source and release packages. Use the Agent Skill with your coding agent to investigate findings and remove unwanted tracking, or run the scanner yourself in the terminal and CI.
 
