@@ -27,10 +27,10 @@ Scan projects using JavaScript, TypeScript, Python, C#, C++, Java, Kotlin, Swift
 Use Node.js 22 or newer on Windows, macOS, or Linux. From the project you want to audit, install the Codex skill with one command:
 
 ```sh
-npx --yes --package=zero-telemetry-skill@0.4.0 zero-telemetry-install --agent codex
+npx --yes --package=zero-telemetry-skill@latest zero-telemetry-install --agent codex
 ```
 
-To scan the current project, run `npx --yes --package=zero-telemetry-skill@0.4.0 zero-telemetry . --fail-on high`.
+To scan the current project, run `npx --yes --package=zero-telemetry-skill@latest zero-telemetry . --fail-on high`.
 
 Alternatively, install from a checkout:
 
